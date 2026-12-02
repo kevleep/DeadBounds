@@ -6,7 +6,7 @@ DeadBounds is a Wolfenstein and DOOM-inspired first-person shooter game where th
 
 
 ## Video Presentation
-[![Watch the video](https://youtube.com)]([https://www.youtube.com/watch?v=j9VEFAx3xls&t=2s](https://youtu.be/j9VEFAx3xls?si=VqD91OJqpZcBCrUf))
+[![Watch the video](https://youtube.com)](https://www.youtube.com/watch?v=j9VEFAx3xls)
 
 ## PCB Link
 [Visit the Repository](https://github.com/kevleep/DeadBounds-PCB)
